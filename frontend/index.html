@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App - TP5</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Todo App</h1>
+      <p class="subtitle">Ajoute, modifie, coche et supprime tes taches.</p>
+
+      <form id="todo-form" class="todo-form">
+        <input id="todo-input" type="text" placeholder="Nouvelle tache" required maxlength="120" />
+        <button type="submit">Ajouter</button>
+      </form>
+
+      <p id="error" class="error" aria-live="polite"></p>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
